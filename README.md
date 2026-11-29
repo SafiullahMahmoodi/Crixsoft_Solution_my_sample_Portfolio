@@ -75,11 +75,11 @@ Add a screenshot of your portfolio website here.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Safiullah Mahmoodi**
 
-Frontend Web Developer
+Full Stack developer
 
-- GitHub: [Your GitHub Profile](https://github.com/SafiullahMahmoodi)
+- GitHub:[ [Your GitHub Profile](https://github.com/SafiullahMahmoodi)]
 
 ## 📄 License
 
