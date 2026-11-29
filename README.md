@@ -45,7 +45,7 @@ Follow these steps to run the project on your computer:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/your-repository-name.git
+   git clone [https://github.com/your-username/your-repository-name.git](https://github.com/SafiullahMahmoodi/Crixsoft_Solution_my_sample_Portfolio)
    ```
 
 2. Open the project folder in Visual Studio Code.
