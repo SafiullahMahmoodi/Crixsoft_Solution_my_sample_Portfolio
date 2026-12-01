@@ -12,8 +12,8 @@ body {
   background-color: rgb(255, 255, 255);
 }
 .container {
-  width: 630px;
-  height: 500px;
+  width: 650px;
+  height: 520px;
   background-color: rgb(47, 47, 52);
   padding: 10px;
   border-radius: 20px;
@@ -33,11 +33,17 @@ body {
 h3 {
   text-decoration: underline;
   color: chocolate;
+  margin-bottom: 10px;
 }
 ul {
   list-style: none;
 }
+li {
+  margin-bottom: 5px;
+}
 .imagecolumn {
+  padding-top: 30px;
+  padding-left: 20px;
   width: 45%;
 }
 .icon {
@@ -47,4 +53,10 @@ ul {
 img {
   width: 300px;
   height: 350px;
+  border-radius: 20px;
+}
+li img {
+  width: 20px;
+  height: 20px;
+  border-radius: 25%;
 }
